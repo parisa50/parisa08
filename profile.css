@@ -1,0 +1,50 @@
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background-color: #fde3b8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.profile-box {
+  display: flex;
+  background-color: #fde3b8;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  gap: 30px;
+}
+
+.profile-image img {
+  width: 255px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.profile-info {
+  max-width: 400px;
+}
+
+.profile-title {
+  background-color: #40dbe0;
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 50px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.profile-info p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin: 5px 0;
+}

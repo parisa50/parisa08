@@ -1,0 +1,37 @@
+/* ตั้งค่าพื้นหลัง */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5deb3; /* สีครีม */
+  font-family: Arial, sans-serif;
+}
+
+/* เมนู */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 40px;
+}
+
+/* ปุ่มเมนู */
+.menu a {
+  background-color: #4dd9e6; /* สีฟ้า */
+  color: black;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 20px 40px;
+  border-radius: 40px;   /* ทำให้เป็นวงรี */
+  text-align: center;
+  display: inline-block;
+  width: 150px;
+  font-family: "Comic Sans MS", cursive, sans-serif; /* ฟอนต์แนวการ์ตูน */
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.menu a:hover {
+  transform: scale(1.05);
+  background-color: #40c6d1;
+}
